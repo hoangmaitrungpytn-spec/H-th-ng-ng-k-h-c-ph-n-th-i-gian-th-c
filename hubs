@@ -1,0 +1,12 @@
+using Microsoft.AspNetCore.SignalR;
+
+namespace HeThongDangKyHocPhan.Hubs
+{
+    public class CourseRegistrationHub : Hub
+    {
+        public async Task SendRegistrationInfo(string hoTen, string maSV, string tenHocPhan)
+        {
+            await Clients.All.SendAsync("ReceiveNewRegistration", hoTen, maSV, tenHocPhan);
+        }
+    }
+}
