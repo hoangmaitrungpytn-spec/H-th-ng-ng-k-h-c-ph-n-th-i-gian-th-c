@@ -1,0 +1,31 @@
+syntax = "proto3";
+option csharp_namespace = "Shared.Contracts.Grpc";
+
+package capacity;
+
+service CourseCapacityGrpc {
+  rpc GetCourses (EmptyRequest) returns (CourseListReply);
+  rpc GetCourse (CourseRequest) returns (CourseReply);
+  rpc ReserveSeat (SeatRequest) returns (SeatReply);
+  rpc ReleaseSeat (SeatRequest) returns (SeatReply);
+}
+
+message EmptyRequest {}
+message CourseRequest { string course_id = 1; }
+message SeatRequest { string course_id = 1; string student_id = 2; }
+
+message CourseReply {
+  string id = 1;
+  string name = 2;
+  int32 capacity = 3;
+  int32 enrolled_count = 4;
+  int32 remaining_seats = 5;
+}
+
+message CourseListReply { repeated CourseReply courses = 1; }
+
+message SeatReply {
+  bool success = 1;
+  string message = 2;
+  int32 remaining_seats = 3;
+}

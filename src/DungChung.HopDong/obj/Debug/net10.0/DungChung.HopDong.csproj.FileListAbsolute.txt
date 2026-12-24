@@ -1,0 +1,13 @@
+C:\HeThongDangKyHocPhan\src\DungChung.HopDong\bin\Debug\net10.0\DungChung.HopDong.deps.json
+C:\HeThongDangKyHocPhan\src\DungChung.HopDong\bin\Debug\net10.0\DungChung.HopDong.dll
+C:\HeThongDangKyHocPhan\src\DungChung.HopDong\bin\Debug\net10.0\DungChung.HopDong.pdb
+C:\HeThongDangKyHocPhan\src\DungChung.HopDong\obj\Debug\net10.0\DungChung.HopDong.csproj.AssemblyReference.cache
+C:\HeThongDangKyHocPhan\src\DungChung.HopDong\obj\Debug\net10.0\DungChung.HopDong.GeneratedMSBuildEditorConfig.editorconfig
+C:\HeThongDangKyHocPhan\src\DungChung.HopDong\obj\Debug\net10.0\DungChung.HopDong.AssemblyInfoInputs.cache
+C:\HeThongDangKyHocPhan\src\DungChung.HopDong\obj\Debug\net10.0\DungChung.HopDong.AssemblyInfo.cs
+C:\HeThongDangKyHocPhan\src\DungChung.HopDong\obj\Debug\net10.0\DungChung.HopDong.csproj.CoreCompileInputs.cache
+C:\HeThongDangKyHocPhan\src\DungChung.HopDong\obj\Debug\net10.0\DungChung.HopDong.sourcelink.json
+C:\HeThongDangKyHocPhan\src\DungChung.HopDong\obj\Debug\net10.0\DungChung.HopDong.dll
+C:\HeThongDangKyHocPhan\src\DungChung.HopDong\obj\Debug\net10.0\refint\DungChung.HopDong.dll
+C:\HeThongDangKyHocPhan\src\DungChung.HopDong\obj\Debug\net10.0\DungChung.HopDong.pdb
+C:\HeThongDangKyHocPhan\src\DungChung.HopDong\obj\Debug\net10.0\ref\DungChung.HopDong.dll

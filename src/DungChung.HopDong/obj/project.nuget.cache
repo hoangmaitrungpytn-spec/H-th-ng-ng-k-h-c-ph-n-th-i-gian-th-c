@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "GCvHLVAgJkA=",
+  "dgSpecHash": "1Xd6VP5Lq40=",
   "success": true,
   "projectFilePath": "C:\\HeThongDangKyHocPhan\\src\\DungChung.HopDong\\DungChung.HopDong.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\ADMIN\\.nuget\\packages\\google.protobuf\\3.37.1\\google.protobuf.3.37.1.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\google.protobuf\\3.36.2\\google.protobuf.3.36.2.nupkg.sha512",
     "C:\\Users\\ADMIN\\.nuget\\packages\\grpc.aspnetcore\\2.85.0\\grpc.aspnetcore.2.85.0.nupkg.sha512",
     "C:\\Users\\ADMIN\\.nuget\\packages\\grpc.aspnetcore.server\\2.85.0\\grpc.aspnetcore.server.2.85.0.nupkg.sha512",
     "C:\\Users\\ADMIN\\.nuget\\packages\\grpc.aspnetcore.server.clientfactory\\2.85.0\\grpc.aspnetcore.server.clientfactory.2.85.0.nupkg.sha512",
@@ -12,7 +12,7 @@
     "C:\\Users\\ADMIN\\.nuget\\packages\\grpc.net.client\\2.85.0\\grpc.net.client.2.85.0.nupkg.sha512",
     "C:\\Users\\ADMIN\\.nuget\\packages\\grpc.net.clientfactory\\2.85.0\\grpc.net.clientfactory.2.85.0.nupkg.sha512",
     "C:\\Users\\ADMIN\\.nuget\\packages\\grpc.net.common\\2.85.0\\grpc.net.common.2.85.0.nupkg.sha512",
-    "C:\\Users\\ADMIN\\.nuget\\packages\\grpc.tools\\2.86.0\\grpc.tools.2.86.0.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\grpc.tools\\2.85.0\\grpc.tools.2.85.0.nupkg.sha512",
     "C:\\Users\\ADMIN\\.nuget\\packages\\microsoft.extensions.configuration\\8.0.0\\microsoft.extensions.configuration.8.0.0.nupkg.sha512",
     "C:\\Users\\ADMIN\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\8.0.0\\microsoft.extensions.configuration.abstractions.8.0.0.nupkg.sha512",
     "C:\\Users\\ADMIN\\.nuget\\packages\\microsoft.extensions.configuration.binder\\8.0.0\\microsoft.extensions.configuration.binder.8.0.0.nupkg.sha512",
