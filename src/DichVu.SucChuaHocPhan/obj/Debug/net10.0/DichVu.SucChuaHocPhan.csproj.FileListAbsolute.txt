@@ -1,0 +1,8 @@
+C:\HeThongDangKyHocPhan\src\DichVu.SucChuaHocPhan\obj\Debug\net10.0\DichVu.SucChuaHocPhan.csproj.AssemblyReference.cache
+C:\HeThongDangKyHocPhan\src\DichVu.SucChuaHocPhan\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\HeThongDangKyHocPhan\src\DichVu.SucChuaHocPhan\obj\Debug\net10.0\DichVu.SucChuaHocPhan.GeneratedMSBuildEditorConfig.editorconfig
+C:\HeThongDangKyHocPhan\src\DichVu.SucChuaHocPhan\obj\Debug\net10.0\DichVu.SucChuaHocPhan.AssemblyInfoInputs.cache
+C:\HeThongDangKyHocPhan\src\DichVu.SucChuaHocPhan\obj\Debug\net10.0\DichVu.SucChuaHocPhan.AssemblyInfo.cs
+C:\HeThongDangKyHocPhan\src\DichVu.SucChuaHocPhan\obj\Debug\net10.0\DichVu.SucChuaHocPhan.csproj.CoreCompileInputs.cache
+C:\HeThongDangKyHocPhan\src\DichVu.SucChuaHocPhan\obj\Debug\net10.0\DichVu.SucChuaHocPhan.MvcApplicationPartsAssemblyInfo.cache
+C:\HeThongDangKyHocPhan\src\DichVu.SucChuaHocPhan\obj\Debug\net10.0\DichVu.SucChuaHocPhan.sourcelink.json
