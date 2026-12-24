@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "dgSpecHash": "GCvHLVAgJkA=",
+  "success": true,
+  "projectFilePath": "C:\\HeThongDangKyHocPhan\\src\\DungChung.HopDong\\DungChung.HopDong.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ADMIN\\.nuget\\packages\\google.protobuf\\3.37.1\\google.protobuf.3.37.1.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\grpc.aspnetcore\\2.85.0\\grpc.aspnetcore.2.85.0.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\grpc.aspnetcore.server\\2.85.0\\grpc.aspnetcore.server.2.85.0.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\grpc.aspnetcore.server.clientfactory\\2.85.0\\grpc.aspnetcore.server.clientfactory.2.85.0.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\grpc.core.api\\2.85.0\\grpc.core.api.2.85.0.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\grpc.net.client\\2.85.0\\grpc.net.client.2.85.0.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\grpc.net.clientfactory\\2.85.0\\grpc.net.clientfactory.2.85.0.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\grpc.net.common\\2.85.0\\grpc.net.common.2.85.0.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\grpc.tools\\2.86.0\\grpc.tools.2.86.0.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\microsoft.extensions.configuration\\8.0.0\\microsoft.extensions.configuration.8.0.0.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\8.0.0\\microsoft.extensions.configuration.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\microsoft.extensions.configuration.binder\\8.0.0\\microsoft.extensions.configuration.binder.8.0.0.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\8.0.1\\microsoft.extensions.dependencyinjection.8.0.1.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\microsoft.extensions.diagnostics\\8.0.1\\microsoft.extensions.diagnostics.8.0.1.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\microsoft.extensions.diagnostics.abstractions\\8.0.1\\microsoft.extensions.diagnostics.abstractions.8.0.1.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\microsoft.extensions.http\\8.0.1\\microsoft.extensions.http.8.0.1.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\microsoft.extensions.logging\\8.0.1\\microsoft.extensions.logging.8.0.1.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.2\\microsoft.extensions.logging.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\microsoft.extensions.options\\8.0.2\\microsoft.extensions.options.8.0.2.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\microsoft.extensions.options.configurationextensions\\8.0.0\\microsoft.extensions.options.configurationextensions.8.0.0.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\microsoft.extensions.primitives\\8.0.0\\microsoft.extensions.primitives.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
